@@ -1,0 +1,619 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<Form version="1.5" maxVersion="1.9" type="org.netbeans.modules.form.forminfo.JFrameFormInfo">
+  <Properties>
+    <Property name="defaultCloseOperation" type="int" value="3"/>
+  </Properties>
+  <SyntheticProperties>
+    <SyntheticProperty name="formSizePolicy" type="int" value="1"/>
+    <SyntheticProperty name="generateCenter" type="boolean" value="false"/>
+  </SyntheticProperties>
+  <AuxValues>
+    <AuxValue name="FormSettings_autoResourcing" type="java.lang.Integer" value="0"/>
+    <AuxValue name="FormSettings_autoSetComponentName" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_generateFQN" type="java.lang.Boolean" value="true"/>
+    <AuxValue name="FormSettings_generateMnemonicsCode" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_i18nAutoMode" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_layoutCodeTarget" type="java.lang.Integer" value="1"/>
+    <AuxValue name="FormSettings_listenerGenerationStyle" type="java.lang.Integer" value="0"/>
+    <AuxValue name="FormSettings_variablesLocal" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_variablesModifier" type="java.lang.Integer" value="2"/>
+  </AuxValues>
+
+  <Layout>
+    <DimensionLayout dim="0">
+      <Group type="103" groupAlignment="0" attributes="0">
+          <Group type="102" attributes="0">
+              <EmptySpace max="-2" attributes="0"/>
+              <Group type="103" groupAlignment="0" attributes="0">
+                  <Group type="102" attributes="0">
+                      <Group type="103" groupAlignment="0" attributes="0">
+                          <Group type="102" alignment="0" attributes="0">
+                              <Group type="103" groupAlignment="0" attributes="0">
+                                  <Component id="jLabel6" alignment="0" min="-2" max="-2" attributes="0"/>
+                                  <Component id="jLabel7" alignment="0" min="-2" max="-2" attributes="0"/>
+                                  <Component id="jLabel8" alignment="0" min="-2" max="-2" attributes="0"/>
+                              </Group>
+                              <EmptySpace type="separate" max="-2" attributes="0"/>
+                              <Group type="103" groupAlignment="0" attributes="0">
+                                  <Component id="pagIbigNumberInp" alignment="0" min="-2" pref="219" max="-2" attributes="0"/>
+                                  <Component id="philHealthNumberInp" alignment="0" min="-2" pref="219" max="-2" attributes="0"/>
+                                  <Component id="tinInp" min="-2" pref="219" max="-2" attributes="0"/>
+                              </Group>
+                          </Group>
+                          <Group type="102" alignment="0" attributes="0">
+                              <Group type="103" groupAlignment="0" attributes="0">
+                                  <Component id="jLabel2" alignment="0" min="-2" max="-2" attributes="0"/>
+                                  <Component id="jLabel3" alignment="0" min="-2" max="-2" attributes="0"/>
+                                  <Component id="jLabel4" alignment="0" min="-2" max="-2" attributes="0"/>
+                                  <Component id="jLabel5" alignment="0" min="-2" max="-2" attributes="0"/>
+                              </Group>
+                              <EmptySpace min="-2" pref="20" max="-2" attributes="0"/>
+                              <Group type="103" groupAlignment="1" max="-2" attributes="0">
+                                  <Component id="lastNameInp" alignment="0" pref="219" max="32767" attributes="0"/>
+                                  <Component id="firstNameInp" alignment="0" max="32767" attributes="0"/>
+                                  <Component id="sssNumberInp" alignment="0" max="32767" attributes="0"/>
+                                  <Component id="employeeNumInp" max="32767" attributes="0"/>
+                              </Group>
+                          </Group>
+                          <Group type="103" alignment="0" groupAlignment="0" max="-2" attributes="0">
+                              <Component id="InsertBtn" max="32767" attributes="0"/>
+                              <Component id="UpdateBtn" pref="391" max="32767" attributes="0"/>
+                              <Component id="DeleteBtn" max="32767" attributes="0"/>
+                          </Group>
+                      </Group>
+                      <EmptySpace pref="27" max="32767" attributes="0"/>
+                      <Component id="jScrollPane1" min="-2" pref="990" max="-2" attributes="0"/>
+                      <EmptySpace min="-2" pref="19" max="-2" attributes="0"/>
+                  </Group>
+                  <Group type="102" alignment="1" attributes="0">
+                      <EmptySpace min="0" pref="0" max="32767" attributes="0"/>
+                      <Group type="103" groupAlignment="0" attributes="0">
+                          <Group type="102" alignment="1" attributes="0">
+                              <Component id="jLabel1" min="-2" max="-2" attributes="0"/>
+                              <EmptySpace min="-2" pref="375" max="-2" attributes="0"/>
+                          </Group>
+                          <Group type="102" alignment="1" attributes="0">
+                              <Component id="viewEmployeeBtn" min="-2" pref="414" max="-2" attributes="0"/>
+                              <EmptySpace min="-2" pref="306" max="-2" attributes="0"/>
+                          </Group>
+                      </Group>
+                  </Group>
+              </Group>
+          </Group>
+      </Group>
+    </DimensionLayout>
+    <DimensionLayout dim="1">
+      <Group type="103" groupAlignment="0" attributes="0">
+          <Group type="102" alignment="1" attributes="0">
+              <EmptySpace max="-2" attributes="0"/>
+              <Component id="jLabel1" min="-2" max="-2" attributes="0"/>
+              <EmptySpace type="unrelated" max="-2" attributes="0"/>
+              <Group type="103" groupAlignment="0" attributes="0">
+                  <Group type="102" attributes="0">
+                      <Group type="103" groupAlignment="3" attributes="0">
+                          <Component id="jLabel2" alignment="3" min="-2" max="-2" attributes="0"/>
+                          <Component id="employeeNumInp" alignment="3" min="-2" max="-2" attributes="0"/>
+                      </Group>
+                      <EmptySpace type="unrelated" max="-2" attributes="0"/>
+                      <Group type="103" groupAlignment="3" attributes="0">
+                          <Component id="jLabel3" alignment="3" min="-2" max="-2" attributes="0"/>
+                          <Component id="lastNameInp" alignment="3" min="-2" max="-2" attributes="0"/>
+                      </Group>
+                      <EmptySpace type="unrelated" max="-2" attributes="0"/>
+                      <Group type="103" groupAlignment="3" attributes="0">
+                          <Component id="jLabel4" alignment="3" min="-2" max="-2" attributes="0"/>
+                          <Component id="firstNameInp" alignment="3" min="-2" max="-2" attributes="0"/>
+                      </Group>
+                      <EmptySpace type="unrelated" max="-2" attributes="0"/>
+                      <Group type="103" groupAlignment="3" attributes="0">
+                          <Component id="jLabel5" alignment="3" min="-2" max="-2" attributes="0"/>
+                          <Component id="sssNumberInp" alignment="3" min="-2" max="-2" attributes="0"/>
+                      </Group>
+                      <EmptySpace type="unrelated" max="-2" attributes="0"/>
+                      <Group type="103" groupAlignment="3" attributes="0">
+                          <Component id="jLabel6" alignment="3" min="-2" max="-2" attributes="0"/>
+                          <Component id="philHealthNumberInp" alignment="3" min="-2" max="-2" attributes="0"/>
+                      </Group>
+                      <EmptySpace type="unrelated" max="-2" attributes="0"/>
+                      <Group type="103" groupAlignment="3" attributes="0">
+                          <Component id="jLabel7" alignment="3" min="-2" max="-2" attributes="0"/>
+                          <Component id="tinInp" alignment="3" min="-2" max="-2" attributes="0"/>
+                      </Group>
+                      <EmptySpace type="unrelated" max="-2" attributes="0"/>
+                      <Group type="103" groupAlignment="3" attributes="0">
+                          <Component id="jLabel8" alignment="3" min="-2" max="-2" attributes="0"/>
+                          <Component id="pagIbigNumberInp" alignment="3" min="-2" max="-2" attributes="0"/>
+                      </Group>
+                      <EmptySpace min="-2" pref="26" max="-2" attributes="0"/>
+                      <Component id="InsertBtn" min="-2" pref="38" max="-2" attributes="0"/>
+                      <EmptySpace type="unrelated" max="-2" attributes="0"/>
+                      <Component id="UpdateBtn" min="-2" pref="38" max="-2" attributes="0"/>
+                      <EmptySpace type="unrelated" max="-2" attributes="0"/>
+                      <Component id="DeleteBtn" min="-2" pref="38" max="-2" attributes="0"/>
+                  </Group>
+                  <Component id="jScrollPane1" min="-2" pref="427" max="-2" attributes="0"/>
+              </Group>
+              <EmptySpace type="unrelated" max="-2" attributes="0"/>
+              <Component id="viewEmployeeBtn" min="-2" pref="38" max="-2" attributes="0"/>
+              <EmptySpace pref="9" max="32767" attributes="0"/>
+          </Group>
+      </Group>
+    </DimensionLayout>
+  </Layout>
+  <SubComponents>
+    <Container class="javax.swing.JScrollPane" name="jScrollPane1">
+      <AuxValues>
+        <AuxValue name="autoScrollPane" type="java.lang.Boolean" value="true"/>
+      </AuxValues>
+
+      <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout"/>
+      <SubComponents>
+        <Component class="javax.swing.JTable" name="EmployeeDataTbl">
+          <Properties>
+            <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+              <Color blue="cc" green="cc" red="cc" type="rgb"/>
+            </Property>
+            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+              <Font name="Noto Sans Batak" size="14" style="0"/>
+            </Property>
+            <Property name="model" type="javax.swing.table.TableModel" editor="org.netbeans.modules.form.editors2.TableModelEditor">
+              <Table columnCount="7" rowCount="34">
+                <Column editable="true" title="Employee Number" type="java.lang.String">
+                  <Data value="10001"/>
+                  <Data value="10002"/>
+                  <Data value="10003"/>
+                  <Data value="10004"/>
+                  <Data value="10005"/>
+                  <Data value="10006"/>
+                  <Data value="10007"/>
+                  <Data value="10008"/>
+                  <Data value="10009"/>
+                  <Data value="10010"/>
+                  <Data value="10011"/>
+                  <Data value="10012"/>
+                  <Data value="10013"/>
+                  <Data value="10014"/>
+                  <Data value="10015"/>
+                  <Data value="10016"/>
+                  <Data value="10017"/>
+                  <Data value="10018"/>
+                  <Data value="10019"/>
+                  <Data value="10020"/>
+                  <Data value="10021"/>
+                  <Data value="10022"/>
+                  <Data value="10023"/>
+                  <Data value="10024"/>
+                  <Data value="10025"/>
+                  <Data value="10026"/>
+                  <Data value="10027"/>
+                  <Data value="10028"/>
+                  <Data value="10029"/>
+                  <Data value="10030"/>
+                  <Data value="10031"/>
+                  <Data value="10032"/>
+                  <Data value="10033"/>
+                  <Data value="10034"/>
+                </Column>
+                <Column editable="true" title="Last Name" type="java.lang.String">
+                  <Data value="Garcia"/>
+                  <Data value="Lim"/>
+                  <Data value="Aquino"/>
+                  <Data value="Reyes"/>
+                  <Data value="Hernandez"/>
+                  <Data value="Villanueva"/>
+                  <Data value="San Jose"/>
+                  <Data value="Romualdez"/>
+                  <Data value="Atienza"/>
+                  <Data value="Alvaro"/>
+                  <Data value="Salcedo"/>
+                  <Data value="Lopez"/>
+                  <Data value="Farala"/>
+                  <Data value="Martinez"/>
+                  <Data value="Romualdez"/>
+                  <Data value="Mata"/>
+                  <Data value="De Leon"/>
+                  <Data value="San Jose"/>
+                  <Data value="Rosario"/>
+                  <Data value="Bautista"/>
+                  <Data value="Lazaro"/>
+                  <Data value="Delos Santos"/>
+                  <Data value="Santos"/>
+                  <Data value="Del Rosario"/>
+                  <Data value="Tolentino"/>
+                  <Data value="Gutierrez"/>
+                  <Data value="Manalaysay"/>
+                  <Data value="Villegas"/>
+                  <Data value="Ramos"/>
+                  <Data value="Maceda"/>
+                  <Data value="Aguilar"/>
+                  <Data value="Castro"/>
+                  <Data value="Martinez"/>
+                  <Data value="Santos"/>
+                </Column>
+                <Column editable="true" title="First Name" type="java.lang.String">
+                  <Data value="Manuel III"/>
+                  <Data value="Antonio"/>
+                  <Data value="Bianca Sofia"/>
+                  <Data value="Isabella"/>
+                  <Data value="Eduard"/>
+                  <Data value="Andrea Mae"/>
+                  <Data value="Brad"/>
+                  <Data value="Alice"/>
+                  <Data value="Rosie"/>
+                  <Data value="Roderick"/>
+                  <Data value="Anthony"/>
+                  <Data value="Josie"/>
+                  <Data value="Martha"/>
+                  <Data value="Leila"/>
+                  <Data value="Fredrick"/>
+                  <Data value="Christian"/>
+                  <Data value="Selena"/>
+                  <Data value="Allison"/>
+                  <Data value="Cydney"/>
+                  <Data value="Mark"/>
+                  <Data value="Darlene"/>
+                  <Data value="Kolby"/>
+                  <Data value="Vella"/>
+                  <Data value="Tomas"/>
+                  <Data value="Jacklyn"/>
+                  <Data value="Percival"/>
+                  <Data value="Garfield"/>
+                  <Data value="Lizeth"/>
+                  <Data value="Carol"/>
+                  <Data value="Emelia"/>
+                  <Data value="Delia"/>
+                  <Data value="John Rafael"/>
+                  <Data value="Carlos Ian"/>
+                  <Data value="Beatriz"/>
+                </Column>
+                <Column editable="true" title="SSS Number" type="java.lang.String">
+                  <Data value="44-4506057-3"/>
+                  <Data value="52-2061274-9"/>
+                  <Data value="30-8870406-2"/>
+                  <Data value="40-2511815-0"/>
+                  <Data value="50-5577638-1"/>
+                  <Data value="49-1632020-8"/>
+                  <Data value="40-2400714-1"/>
+                  <Data value="55-4476527-2"/>
+                  <Data value="41-0644692-3"/>
+                  <Data value="64-7605054-4"/>
+                  <Data value="26-9647608-3"/>
+                  <Data value="44-8563448-3"/>
+                  <Data value="45-5656375-0"/>
+                  <Data value="27-2090996-4"/>
+                  <Data value="26-8768374-1"/>
+                  <Data value="49-2959312-6"/>
+                  <Data value="27-2090208-8"/>
+                  <Data value="45-3251383-0"/>
+                  <Data value="49-1629900-2"/>
+                  <Data value="49-1647342-5"/>
+                  <Data value="45-5627168-2"/>
+                  <Data value="52-0109570-6"/>
+                  <Data value="52-9883524-3"/>
+                  <Data value="45-5866331-6"/>
+                  <Data value="47-1692793-0"/>
+                  <Data value="40-9504657-8"/>
+                  <Data value="45-3298166-4"/>
+                  <Data value="40-2400719-4"/>
+                  <Data value="60-1152206-4"/>
+                  <Data value="54-1331005-0"/>
+                  <Data value="52-185925301"/>
+                  <Data value="26-7145133-4"/>
+                  <Data value="11-5062972-7"/>
+                  <Data value="20-2987501-5"/>
+                </Column>
+                <Column editable="true" title="PhilHealth Number" type="java.lang.String">
+                  <Data value="820126853951"/>
+                  <Data value="331735646338"/>
+                  <Data value="177451189665"/>
+                  <Data value="341911411254"/>
+                  <Data value="957436191812"/>
+                  <Data value="382189453145"/>
+                  <Data value="239192926939"/>
+                  <Data value="545652640232"/>
+                  <Data value="708988234853"/>
+                  <Data value="578114853194"/>
+                  <Data value="126445315652"/>
+                  <Data value="431709011012"/>
+                  <Data value="233693897247"/>
+                  <Data value="515741057496"/>
+                  <Data value="308366860059"/>
+                  <Data value="824187961962"/>
+                  <Data value="587272469938"/>
+                  <Data value="745148459521"/>
+                  <Data value="579253435499"/>
+                  <Data value="399665157135"/>
+                  <Data value="606386917510"/>
+                  <Data value="357451271274"/>
+                  <Data value="548670482885"/>
+                  <Data value="953901539995"/>
+                  <Data value="753800654114"/>
+                  <Data value="797639382265"/>
+                  <Data value="810909286264"/>
+                  <Data value="934389652994"/>
+                  <Data value="351830469744"/>
+                  <Data value="465087894112"/>
+                  <Data value="136451303068"/>
+                  <Data value="601644902402"/>
+                  <Data value="380685387212"/>
+                  <Data value="918460050077"/>
+                </Column>
+                <Column editable="true" title="TIN" type="java.lang.String">
+                  <Data value="442-605-657-000"/>
+                  <Data value="683-102-776-000"/>
+                  <Data value="971-711-280-000"/>
+                  <Data value="876-809-437-000"/>
+                  <Data value="031-702-374-000"/>
+                  <Data value="317-674-022-000"/>
+                  <Data value="672-474-690-000"/>
+                  <Data value="888-572-294-000"/>
+                  <Data value="604-997-793-000"/>
+                  <Data value="525-420-419-000"/>
+                  <Data value="210-805-911-000"/>
+                  <Data value="218-489-737-000"/>
+                  <Data value="210-835-851-000"/>
+                  <Data value="275-792-513-000"/>
+                  <Data value="598-065-761-000"/>
+                  <Data value="103-100-522-000"/>
+                  <Data value="482-259-498-000"/>
+                  <Data value="121-203-336-000"/>
+                  <Data value="122-244-511-000"/>
+                  <Data value="273-970-941-000"/>
+                  <Data value="354-650-951-000"/>
+                  <Data value="187-500-345-000"/>
+                  <Data value="101-558-994-000"/>
+                  <Data value="560-735-732-000"/>
+                  <Data value="841-177-857-000"/>
+                  <Data value="502-995-671-000"/>
+                  <Data value="336-676-445-000"/>
+                  <Data value="210-395-397-000"/>
+                  <Data value="395-032-717-000"/>
+                  <Data value="215-973-013-000"/>
+                  <Data value="599-312-588-000"/>
+                  <Data value="404-768-309-000"/>
+                  <Data value="256-436-296-000"/>
+                  <Data value="911-529-713-000"/>
+                </Column>
+                <Column editable="true" title="Pag-IBIG Number" type="java.lang.String">
+                  <Data value="691295330870"/>
+                  <Data value="663904995411"/>
+                  <Data value="171519773969"/>
+                  <Data value="416946776041"/>
+                  <Data value="952347222457"/>
+                  <Data value="441093369646"/>
+                  <Data value="210850209964"/>
+                  <Data value="211385556888"/>
+                  <Data value="260107732354"/>
+                  <Data value="799254095212"/>
+                  <Data value="218002473454"/>
+                  <Data value="113071293354"/>
+                  <Data value="631130283546"/>
+                  <Data value="101205445886"/>
+                  <Data value="223057707853"/>
+                  <Data value="631052853464"/>
+                  <Data value="719007608464"/>
+                  <Data value="114901859343"/>
+                  <Data value="265104358643"/>
+                  <Data value="260054585575"/>
+                  <Data value="104907708845"/>
+                  <Data value="113017988667"/>
+                  <Data value="360028104576"/>
+                  <Data value="913108649964"/>
+                  <Data value="210546661243"/>
+                  <Data value="210897095686"/>
+                  <Data value="211274476563"/>
+                  <Data value="122238077997"/>
+                  <Data value="212141893454"/>
+                  <Data value="515012579765"/>
+                  <Data value="110018813465"/>
+                  <Data value="697764069311"/>
+                  <Data value="993372963726"/>
+                  <Data value="874042259378"/>
+                </Column>
+              </Table>
+            </Property>
+            <Property name="columnModel" type="javax.swing.table.TableColumnModel" editor="org.netbeans.modules.form.editors2.TableColumnModelEditor">
+              <TableColumnModel selectionModel="0">
+                <Column maxWidth="-1" minWidth="-1" prefWidth="-1" resizable="true">
+                  <Title/>
+                  <Editor/>
+                  <Renderer/>
+                </Column>
+                <Column maxWidth="-1" minWidth="-1" prefWidth="-1" resizable="true">
+                  <Title/>
+                  <Editor/>
+                  <Renderer/>
+                </Column>
+                <Column maxWidth="-1" minWidth="-1" prefWidth="-1" resizable="true">
+                  <Title/>
+                  <Editor/>
+                  <Renderer/>
+                </Column>
+                <Column maxWidth="-1" minWidth="-1" prefWidth="-1" resizable="true">
+                  <Title/>
+                  <Editor/>
+                  <Renderer/>
+                </Column>
+                <Column maxWidth="-1" minWidth="-1" prefWidth="-1" resizable="true">
+                  <Title/>
+                  <Editor/>
+                  <Renderer/>
+                </Column>
+                <Column maxWidth="-1" minWidth="-1" prefWidth="-1" resizable="true">
+                  <Title/>
+                  <Editor/>
+                  <Renderer/>
+                </Column>
+                <Column maxWidth="-1" minWidth="-1" prefWidth="-1" resizable="true">
+                  <Title/>
+                  <Editor/>
+                  <Renderer/>
+                </Column>
+              </TableColumnModel>
+            </Property>
+            <Property name="gridColor" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+              <Color blue="0" green="0" red="0" type="rgb"/>
+            </Property>
+            <Property name="selectionBackground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+              <Color blue="0" green="0" red="0" type="rgb"/>
+            </Property>
+            <Property name="showGrid" type="boolean" value="false"/>
+            <Property name="showHorizontalLines" type="boolean" value="true"/>
+            <Property name="tableHeader" type="javax.swing.table.JTableHeader" editor="org.netbeans.modules.form.editors2.JTableHeaderEditor">
+              <TableHeader reorderingAllowed="true" resizingAllowed="true"/>
+            </Property>
+          </Properties>
+          <Events>
+            <EventHandler event="componentAdded" listener="java.awt.event.ContainerListener" parameters="java.awt.event.ContainerEvent" handler="EmployeeDataTblComponentAdded"/>
+            <EventHandler event="componentRemoved" listener="java.awt.event.ContainerListener" parameters="java.awt.event.ContainerEvent" handler="EmployeeDataTblComponentRemoved"/>
+            <EventHandler event="mouseClicked" listener="java.awt.event.MouseListener" parameters="java.awt.event.MouseEvent" handler="EmployeeDataTblMouseClicked"/>
+          </Events>
+        </Component>
+      </SubComponents>
+    </Container>
+    <Component class="javax.swing.JLabel" name="jLabel1">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Lucida Grande" size="48" style="1"/>
+        </Property>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color blue="99" green="0" red="0" type="rgb"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="MotorPH Employee Records"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="jLabel2">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Noto Sans Kannada" size="16" style="1"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="Employee Number :"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="jLabel3">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Noto Sans Kannada" size="16" style="1"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="Last Name :"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="jLabel4">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Noto Sans Kannada" size="16" style="1"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="First Name :"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="jLabel5">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Noto Sans Kannada" size="16" style="1"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="SSS Number :"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="jLabel6">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Noto Sans Kannada" size="16" style="1"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="PhilHealth Number :"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="jLabel7">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Noto Sans Kannada" size="16" style="1"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="TIN :"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="jLabel8">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Noto Sans Kannada" size="16" style="1"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="Pag-IBIG Number :"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="employeeNumInp">
+    </Component>
+    <Component class="javax.swing.JTextField" name="lastNameInp">
+    </Component>
+    <Component class="javax.swing.JTextField" name="firstNameInp">
+    </Component>
+    <Component class="javax.swing.JTextField" name="sssNumberInp">
+    </Component>
+    <Component class="javax.swing.JTextField" name="philHealthNumberInp">
+    </Component>
+    <Component class="javax.swing.JTextField" name="tinInp">
+    </Component>
+    <Component class="javax.swing.JTextField" name="pagIbigNumberInp">
+    </Component>
+    <Component class="javax.swing.JButton" name="DeleteBtn">
+      <Properties>
+        <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color blue="99" green="33" red="0" type="rgb"/>
+        </Property>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Lucida Grande" size="18" style="1"/>
+        </Property>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color blue="ff" green="ff" red="ff" type="rgb"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="Delete"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JButton" name="InsertBtn">
+      <Properties>
+        <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color blue="99" green="33" red="0" type="rgb"/>
+        </Property>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Lucida Grande" size="18" style="1"/>
+        </Property>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color blue="ff" green="ff" red="ff" type="rgb"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="Insert"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="InsertBtnActionPerformed"/>
+      </Events>
+    </Component>
+    <Component class="javax.swing.JButton" name="UpdateBtn">
+      <Properties>
+        <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color blue="99" green="33" red="0" type="rgb"/>
+        </Property>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Lucida Grande" size="18" style="1"/>
+        </Property>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color blue="ff" green="ff" red="ff" type="rgb"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="Update"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JButton" name="viewEmployeeBtn">
+      <Properties>
+        <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color blue="99" green="33" red="0" type="rgb"/>
+        </Property>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Lucida Grande" size="18" style="1"/>
+        </Property>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color blue="ff" green="ff" red="ff" type="rgb"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="View Employee"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="viewEmployeeBtnActionPerformed"/>
+      </Events>
+    </Component>
+  </SubComponents>
+</Form>
